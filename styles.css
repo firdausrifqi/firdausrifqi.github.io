@@ -373,10 +373,45 @@ section {
   margin-bottom: 22px;
 }
 
+.studio-groups {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+
+.studio-group-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 10px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--line);
+}
+
+.studio-group-head h3 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+}
+
+.studio-group-meta {
+  font-size: 0.86rem;
+  color: var(--ink-soft);
+  font-weight: 500;
+}
+
 .games-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 20px;
+}
+
+.games-grid--two {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
 .game-card {
@@ -754,6 +789,7 @@ section {
 
   .games-featured,
   .games-grid,
+  .games-grid--two,
   .systems-grid,
   .other-list {
     grid-template-columns: 1fr;

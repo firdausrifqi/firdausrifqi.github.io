@@ -78,16 +78,10 @@
     </div>
   `;
 
-  // Game cards + Filters
-  const categories = ["All", "Featured", "Adventure", "Action & RPG", "Horror & Mystery", "Roleplay & Tycoon"];
+  // Game cards grouped by studio (newest to oldest) + Studio Filters
+  const studios = data.studioOrder || [];
+  const filterOptions = ["All", ...studios.map((s) => s.id)];
   let activeFilter = "All";
-
-  const matchCategory = (game, filter) => {
-    if (filter === "All") return true;
-    if (filter === "Featured") return Boolean(game.featured);
-    if (filter === "Action & RPG") return /action|rpg|simulator/i.test(game.category);
-    return game.category === filter;
-  };
 
   const renderCard = (g) => {
     const media = g.thumbnail
@@ -124,26 +118,40 @@
   };
 
   const renderGames = () => {
-    const list = data.games.filter((g) => matchCategory(g, activeFilter));
     const featuredEl = document.getElementById("games-featured");
     const gridEl = document.getElementById("games-grid");
+    featuredEl.style.display = "none";
+    featuredEl.innerHTML = "";
+    gridEl.className = "studio-groups";
 
-    if (activeFilter === "All") {
-      const topTwo = list.filter((g) => g.featured);
-      const rest = list.filter((g) => !g.featured);
-      featuredEl.style.display = "grid";
-      featuredEl.innerHTML = topTwo.map(renderCard).join("");
-      gridEl.innerHTML = rest.map(renderCard).join("");
-    } else {
-      featuredEl.style.display = "none";
-      featuredEl.innerHTML = "";
-      gridEl.innerHTML = list.map(renderCard).join("");
-    }
+    const visibleStudios =
+      activeFilter === "All"
+        ? studios
+        : studios.filter((s) => s.id === activeFilter);
+
+    gridEl.innerHTML = visibleStudios
+      .map((st) => {
+        const items = data.games.filter((g) => g.studioGroup === st.id);
+        if (!items.length) return "";
+        const colsClass = items.length === 2 ? "games-grid games-grid--two" : "games-grid";
+        return `
+          <div class="studio-group">
+            <div class="studio-group-head">
+              <h3>${esc(st.label)}</h3>
+              <span class="studio-group-meta">${esc(st.role)}, ${esc(st.period)}</span>
+            </div>
+            <div class="${colsClass}">
+              ${items.map(renderCard).join("")}
+            </div>
+          </div>
+        `;
+      })
+      .join("");
   };
 
   const filtersEl = document.getElementById("game-filters");
   const renderFilters = () => {
-    filtersEl.innerHTML = categories
+    filtersEl.innerHTML = filterOptions
       .map(
         (cat) => `
         <button

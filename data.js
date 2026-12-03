@@ -44,61 +44,23 @@ window.PORTFOLIO_DATA = {
     tags: ["Lua/Luau", "Technical Framework", "Code Reviews", "Railway Simulation"]
   },
 
-  // Shipped Roblox titles (ordered by impact & studio quality; easy to edit or reorder)
+  // Shipped Roblox titles ordered by studio (newest to oldest)
+  studioOrder: [
+    { id: "Losi Studio", label: "Losi Studio", period: "Apr 2026 - Present", role: "Roblox Game Developer" },
+    { id: "DumbWays ID", label: "DumbWays ID", period: "Jan 2024 - Feb 2026", role: "Roblox Game Developer" },
+    { id: "HH Games Studio", label: "HH Games Studio", period: "May 2022 - Oct 2023", role: "Roblox & Mobile Game Developer" }
+  ],
+
   games: [
-    {
-      title: "Fish And Monsters!",
-      studio: "Losi Studio",
-      role: "Roblox Game Developer",
-      period: "Apr 2026 - Present",
-      visits: "2.3M+ Visits",
-      category: "Adventure",
-      featured: true,
-      url: "https://www.roblox.com/games/111385005478215",
-      thumbnail: "./assets/games/fish-and-monsters.png",
-      verified: true,
-      built:
-        "Engineered core gameplay mechanics, persistent backend player database schemas in Luau/Rojo, and server-side anti-cheat validation reducing exploiting by 80%+.",
-      tags: ["Luau & Rojo", "Player Database", "Anti-Cheat"]
-    },
-    {
-      title: "BETA | Big Boss World",
-      studio: "HH Games Studio",
-      role: "Roblox & Mobile Game Developer",
-      period: "May 2022 - Oct 2023",
-      visits: "1.8M+ Visits",
-      category: "Roleplay & Tycoon",
-      featured: true,
-      url: "https://www.roblox.com/games/6464597511",
-      thumbnail: "./assets/games/beta-big-boss-world.png",
-      verified: true,
-      built:
-        "Built commercial gameplay systems in Lua/Luau and created reusable code libraries that cut development time by 30% across studio projects.",
-      tags: ["Lua/Luau", "Reusable Libraries", "Tycoon Systems"]
-    },
-    {
-      title: "Hafiz GO : Skyland Tower",
-      studio: "HH Games Studio / Al Qolam Pictures",
-      role: "Roblox Game Developer",
-      period: "May 2022 - Oct 2023",
-      visits: "810K+ Visits",
-      category: "Obby & Platformer",
-      featured: false,
-      url: "https://www.roblox.com/games/5911641962",
-      thumbnail: "./assets/games/hafiz-go-skyland-tower.png",
-      verified: true,
-      built:
-        "Developed gameplay logic and obstacle-course mechanics in Lua/Luau for a commercial branded Roblox experience.",
-      tags: ["Lua/Luau", "Gameplay Scripting", "Branded Title"]
-    },
+    // 1. Losi Studio (newest)
     {
       title: "HOTEL ANOMALY",
+      studioGroup: "Losi Studio",
       studio: "Losi Studio",
       role: "Roblox Game Developer",
       period: "Apr 2026 - Present",
       visits: "376K+ Visits",
       category: "Horror & Mystery",
-      featured: false,
       url: "https://www.roblox.com/games/70575351571626",
       thumbnail: "./assets/games/the-jail-hotel-anomaly.png",
       verified: true,
@@ -107,13 +69,45 @@ window.PORTFOLIO_DATA = {
       tags: ["Luau & Rojo", "Server Security", "Live Updates"]
     },
     {
+      title: "Fish And Monsters!",
+      studioGroup: "Losi Studio",
+      studio: "Losi Studio",
+      role: "Roblox Game Developer",
+      period: "Apr 2026 - Present",
+      visits: "2.3M+ Visits",
+      category: "Adventure",
+      url: "https://www.roblox.com/games/111385005478215",
+      thumbnail: "./assets/games/fish-and-monsters.png",
+      verified: true,
+      built:
+        "Engineered core gameplay mechanics, persistent backend player database schemas in Luau/Rojo, and server-side anti-cheat validation reducing exploiting by 80%+.",
+      tags: ["Luau & Rojo", "Player Database", "Anti-Cheat"]
+    },
+    {
+      title: "Ride Brainrot For Brainrots!",
+      studioGroup: "Losi Studio",
+      studio: "Losi Studio",
+      role: "Roblox Game Developer",
+      period: "Apr 2026 - Present",
+      visits: "1.5M+ Visits",
+      category: "Adventure",
+      url: "https://www.roblox.com/games/78762878926445/Ride-Brainrot-For-Brainrots",
+      thumbnail: "./assets/games/ride-brainrot-for-brainrots.jpg",
+      verified: true,
+      built:
+        "Engineered core gameplay systems, backend player database schemas, and server-side anti-cheat validation in Lua/Luau and Rojo.",
+      tags: ["Luau & Rojo", "Backend DB", "Anti-Cheat"]
+    },
+
+    // 2. DumbWays ID
+    {
       title: "Hunt Party Sword Simulator",
+      studioGroup: "DumbWays ID",
       studio: "DumbWays ID (Ntap Studio)",
       role: "Roblox Game Developer",
       period: "Jan 2024 - Feb 2026",
       visits: "101.8K+ Visits",
       category: "Action & Simulator",
-      featured: false,
       url: "https://www.roblox.com/games/136098547138128",
       thumbnail: "./assets/games/hunt-party-sword-simulator.png",
       verified: true,
@@ -123,12 +117,12 @@ window.PORTFOLIO_DATA = {
     },
     {
       title: "Blox Dungeon MMORPG",
+      studioGroup: "DumbWays ID",
       studio: "DumbWays ID (Ntap Studio)",
       role: "Roblox Game Developer",
       period: "Jan 2024 - Feb 2026",
       visits: "4.8K+ Visits",
       category: "Action & RPG",
-      featured: false,
       url: "https://www.roblox.com/games/15964256383",
       thumbnail: "./assets/games/blox-dungeon-mmorpg.png",
       verified: true,
@@ -138,12 +132,12 @@ window.PORTFOLIO_DATA = {
     },
     {
       title: "[BETA] KTA : Kill The Anomaly",
+      studioGroup: "DumbWays ID",
       studio: "DumbWays ID (Ntap Studio)",
       role: "Roblox Game Developer",
       period: "Jan 2024 - Feb 2026",
       visits: "1.1K+ Visits",
       category: "Horror & Mystery",
-      featured: false,
       url: "https://www.roblox.com/games/72578345436405/KTA-Kill-The-Anomaly",
       thumbnail: "./assets/games/beta-kta-kill-the-anomaly.png",
       verified: true,
@@ -151,20 +145,37 @@ window.PORTFOLIO_DATA = {
         "Designed responsive in-game UI and gameplay progression modules in Roblox Studio using Lua/Luau.",
       tags: ["UI Design", "Lua/Luau", "Beta Release"]
     },
+
+    // 3. HH Games Studio (oldest)
     {
-      title: "Ride Brainrot For Brainrots!",
-      studio: "Losi Studio",
-      role: "Roblox Game Developer",
-      period: "Apr 2026 - Present",
-      visits: "1.5M+ Visits",
-      category: "Adventure",
-      featured: false,
-      url: "https://www.roblox.com/games/78762878926445/Ride-Brainrot-For-Brainrots",
-      thumbnail: "./assets/games/ride-brainrot-for-brainrots.jpg",
+      title: "BETA | Big Boss World",
+      studioGroup: "HH Games Studio",
+      studio: "HH Games Studio",
+      role: "Roblox & Mobile Game Developer",
+      period: "May 2022 - Oct 2023",
+      visits: "1.8M+ Visits",
+      category: "Roleplay & Tycoon",
+      url: "https://www.roblox.com/games/6464597511",
+      thumbnail: "./assets/games/beta-big-boss-world.png",
       verified: true,
       built:
-        "Engineered core gameplay systems, backend player database schemas, and server-side anti-cheat validation in Lua/Luau and Rojo.",
-      tags: ["Luau & Rojo", "Backend DB", "Anti-Cheat"]
+        "Built commercial gameplay systems in Lua/Luau and created reusable code libraries that cut development time by 30% across studio projects.",
+      tags: ["Lua/Luau", "Reusable Libraries", "Tycoon Systems"]
+    },
+    {
+      title: "Hafiz GO : Skyland Tower",
+      studioGroup: "HH Games Studio",
+      studio: "HH Games Studio / Al Qolam Pictures",
+      role: "Roblox Game Developer",
+      period: "May 2022 - Oct 2023",
+      visits: "810K+ Visits",
+      category: "Obby & Platformer",
+      url: "https://www.roblox.com/games/5911641962",
+      thumbnail: "./assets/games/hafiz-go-skyland-tower.png",
+      verified: true,
+      built:
+        "Developed gameplay logic and obstacle-course mechanics in Lua/Luau for a commercial branded Roblox experience.",
+      tags: ["Lua/Luau", "Gameplay Scripting", "Branded Title"]
     }
   ],
 
