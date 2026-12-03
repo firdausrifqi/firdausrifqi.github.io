@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhamad Rifqi Firdaus — Roblox Game Developer &amp; Lead Programmer</title>
+  <meta
+    name="description"
+    content="Portfolio of Muhamad Rifqi Firdaus, Roblox Game Developer and Lead Programmer with 4+ years of full-time Lua/Luau and Rojo experience across 10+ live titles totaling 65M+ visits."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" id="brand-name">Muhamad Rifqi Firdaus</a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#games">Games</a>
+        <a href="#systems">Systems</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="btn btn-primary" id="header-cv" href="./assets/Muhamad-Rifqi-Firdaus-CV.pdf" target="_blank" rel="noopener">
+        Download CV
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+    <div class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="hero-role" id="hero-role"></span>
+          <h1 id="hero-headline"></h1>
+          <p class="hero-summary" id="hero-summary"></p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" id="hero-cv" href="./assets/Muhamad-Rifqi-Firdaus-CV.pdf" target="_blank" rel="noopener">
+              Download CV (PDF)
+            </a>
+            <button type="button" class="btn btn-secondary" id="copy-discord-btn">
+              Copy Discord: xkius
+            </button>
+            <a class="btn btn-secondary" id="hero-linkedin" href="https://linkedin.com/in/firdausrifqi" target="_blank" rel="noopener">
+              LinkedIn
+            </a>
+          </div>
+          <div class="stats-row" id="stats-row"></div>
+        </div>
+
+        <article class="flagship-stage" id="flagship-stage" aria-label="Flagship title"></article>
+      </div>
+    </div>
+
+    <section id="games">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2>Shipped Roblox titles</h2>
+            <p class="section-sub">
+              Live commercial and beta experiences built with Lua/Luau, Roblox Studio, and Rojo.
+            </p>
+          </div>
+          <div class="filters" id="game-filters" role="tablist" aria-label="Filter games"></div>
+        </div>
+        <div class="games-featured" id="games-featured"></div>
+        <div class="games-grid" id="games-grid"></div>
+      </div>
+    </section>
+
+    <section id="systems">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2>Engineering &amp; systems</h2>
+            <p class="section-sub">
+              Core technical areas I own from architecture and prototyping through live operations.
+            </p>
+          </div>
+        </div>
+        <div class="systems-grid" id="systems-grid"></div>
+        <div class="other-list" id="other-projects"></div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2>Experience &amp; background</h2>
+            <p class="section-sub">
+              Four-plus years of full-time game programming, multiplayer servers, and web development.
+            </p>
+          </div>
+        </div>
+        <div class="two-col">
+          <div class="timeline" id="experience-list"></div>
+          <aside class="side-stack">
+            <div class="panel" id="education-panel"></div>
+            <div class="panel" id="skills-panel"></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <div class="contact-band">
+          <div>
+            <h2>Available for remote Roblox roles</h2>
+            <p>
+              Based in Indonesia (UTC+7) and experienced working with remote game teams. Reach out by email, LinkedIn, or Discord.
+            </p>
+          </div>
+          <div class="contact-actions">
+            <a class="btn btn-primary" id="contact-email" href="mailto:firdausrifqi123@gmail.com">
+              Email firdausrifqi123@gmail.com
+            </a>
+            <button type="button" class="btn btn-ghost-dark" id="contact-discord-btn">
+              Copy Discord: xkius
+            </button>
+            <a class="btn btn-ghost-dark" id="contact-linkedin" href="https://linkedin.com/in/firdausrifqi" target="_blank" rel="noopener">
+              LinkedIn
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap site-footer">
+    <span id="footer-copy"></span>
+    <span>Serang, Banten, Indonesia (UTC+7)</span>
+  </footer>
+
+  <script src="./data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
